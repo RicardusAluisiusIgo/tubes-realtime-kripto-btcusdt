@@ -1,0 +1,119 @@
+2026-12-12 18:00:08,178 | INFO | Koneksi PostgreSQL ke database 'tubes_kripto' BERHASIL.
+2026-12-12 18:00:09,422 | INFO | Terhubung ke wss://data-stream.binance.vision:443/ws/btcusdt@aggTrade | Target durasi: 30.0 menit
+2026-12-12 18:00:38,779 | INFO | PROGRES 0.5/30.0 menit | Diterima: 223 | Tersimpan Unik: 223 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:01:08,981 | INFO | PROGRES 1.0/30.0 menit | Diterima: 342 | Tersimpan Unik: 340 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:01:39,171 | INFO | PROGRES 1.5/30.0 menit | Diterima: 763 | Tersimpan Unik: 763 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:02:09,490 | INFO | PROGRES 2.0/30.0 menit | Diterima: 931 | Tersimpan Unik: 931 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:02:40,229 | INFO | PROGRES 2.5/30.0 menit | Diterima: 1139 | Tersimpan Unik: 1139 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:03:10,465 | INFO | PROGRES 3.0/30.0 menit | Diterima: 1253 | Tersimpan Unik: 1252 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:03:40,553 | INFO | PROGRES 3.5/30.0 menit | Diterima: 1423 | Tersimpan Unik: 1423 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:04:11,745 | INFO | PROGRES 4.1/30.0 menit | Diterima: 1619 | Tersimpan Unik: 1619 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:04:42,422 | INFO | PROGRES 4.6/30.0 menit | Diterima: 1729 | Tersimpan Unik: 1729 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:05:12,256 | INFO | PROGRES 5.1/30.0 menit | Diterima: 1852 | Tersimpan Unik: 1852 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:05:42,899 | INFO | PROGRES 5.6/30.0 menit | Diterima: 1978 | Tersimpan Unik: 1977 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:06:13,972 | INFO | PROGRES 6.1/30.0 menit | Diterima: 2172 | Tersimpan Unik: 2172 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:06:44,200 | INFO | PROGRES 6.6/30.0 menit | Diterima: 2388 | Tersimpan Unik: 2388 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:07:14,517 | INFO | PROGRES 7.1/30.0 menit | Diterima: 2884 | Tersimpan Unik: 2882 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:07:45,410 | INFO | PROGRES 7.6/30.0 menit | Diterima: 3038 | Tersimpan Unik: 3038 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:08:15,432 | INFO | PROGRES 8.1/30.0 menit | Diterima: 3247 | Tersimpan Unik: 3242 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:08:45,629 | INFO | PROGRES 8.6/30.0 menit | Diterima: 3507 | Tersimpan Unik: 3507 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:09:16,766 | INFO | PROGRES 9.1/30.0 menit | Diterima: 3777 | Tersimpan Unik: 3777 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:09:47,082 | INFO | PROGRES 9.6/30.0 menit | Diterima: 4159 | Tersimpan Unik: 4159 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:10:17,162 | INFO | PROGRES 10.1/30.0 menit | Diterima: 4690 | Tersimpan Unik: 4622 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:10:47,846 | INFO | PROGRES 10.7/30.0 menit | Diterima: 4883 | Tersimpan Unik: 4883 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:11:17,895 | INFO | PROGRES 11.2/30.0 menit | Diterima: 5212 | Tersimpan Unik: 5210 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:11:47,916 | INFO | PROGRES 11.7/30.0 menit | Diterima: 5510 | Tersimpan Unik: 5499 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:12:18,025 | INFO | PROGRES 12.2/30.0 menit | Diterima: 5785 | Tersimpan Unik: 5778 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:12:48,042 | INFO | PROGRES 12.7/30.0 menit | Diterima: 6007 | Tersimpan Unik: 6007 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:13:18,348 | INFO | PROGRES 13.2/30.0 menit | Diterima: 6278 | Tersimpan Unik: 6278 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:13:48,517 | INFO | PROGRES 13.7/30.0 menit | Diterima: 6429 | Tersimpan Unik: 6427 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:14:18,870 | INFO | PROGRES 14.2/30.0 menit | Diterima: 6767 | Tersimpan Unik: 6767 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:14:49,094 | INFO | PROGRES 14.7/30.0 menit | Diterima: 7009 | Tersimpan Unik: 7007 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:15:19,966 | INFO | PROGRES 15.2/30.0 menit | Diterima: 7265 | Tersimpan Unik: 7265 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:15:50,017 | INFO | PROGRES 15.7/30.0 menit | Diterima: 7510 | Tersimpan Unik: 7508 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:16:20,105 | INFO | PROGRES 16.2/30.0 menit | Diterima: 7938 | Tersimpan Unik: 7938 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:16:50,490 | INFO | PROGRES 16.7/30.0 menit | Diterima: 8176 | Tersimpan Unik: 8176 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:17:21,180 | INFO | PROGRES 17.2/30.0 menit | Diterima: 8479 | Tersimpan Unik: 8478 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:17:51,736 | INFO | PROGRES 17.7/30.0 menit | Diterima: 8690 | Tersimpan Unik: 8690 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:18:22,126 | INFO | PROGRES 18.2/30.0 menit | Diterima: 8779 | Tersimpan Unik: 8779 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:18:52,326 | INFO | PROGRES 18.7/30.0 menit | Diterima: 8856 | Tersimpan Unik: 8854 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:19:22,427 | INFO | PROGRES 19.2/30.0 menit | Diterima: 8912 | Tersimpan Unik: 8912 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:19:52,387 | INFO | PROGRES 19.7/30.0 menit | Diterima: 9081 | Tersimpan Unik: 9081 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:20:23,156 | INFO | PROGRES 20.2/30.0 menit | Diterima: 9294 | Tersimpan Unik: 9294 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:20:53,395 | INFO | PROGRES 20.8/30.0 menit | Diterima: 9469 | Tersimpan Unik: 9469 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:21:23,490 | INFO | PROGRES 21.3/30.0 menit | Diterima: 9745 | Tersimpan Unik: 9744 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:21:53,830 | INFO | PROGRES 21.8/30.0 menit | Diterima: 9948 | Tersimpan Unik: 9947 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:22:24,696 | INFO | PROGRES 22.3/30.0 menit | Diterima: 10263 | Tersimpan Unik: 10263 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:22:55,301 | INFO | PROGRES 22.8/30.0 menit | Diterima: 10435 | Tersimpan Unik: 10434 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:23:25,520 | INFO | PROGRES 23.3/30.0 menit | Diterima: 10839 | Tersimpan Unik: 10839 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:23:55,663 | INFO | PROGRES 23.8/30.0 menit | Diterima: 11031 | Tersimpan Unik: 11031 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:24:25,710 | INFO | PROGRES 24.3/30.0 menit | Diterima: 11220 | Tersimpan Unik: 11219 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:24:56,476 | INFO | PROGRES 24.8/30.0 menit | Diterima: 11377 | Tersimpan Unik: 11377 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:25:26,602 | INFO | PROGRES 25.3/30.0 menit | Diterima: 11484 | Tersimpan Unik: 11484 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:25:56,787 | INFO | PROGRES 25.8/30.0 menit | Diterima: 11582 | Tersimpan Unik: 11579 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:26:26,886 | INFO | PROGRES 26.3/30.0 menit | Diterima: 11647 | Tersimpan Unik: 11645 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:26:57,386 | INFO | PROGRES 26.8/30.0 menit | Diterima: 11706 | Tersimpan Unik: 11705 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:27:27,423 | INFO | PROGRES 27.3/30.0 menit | Diterima: 11927 | Tersimpan Unik: 11925 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:27:57,432 | INFO | PROGRES 27.8/30.0 menit | Diterima: 12026 | Tersimpan Unik: 12024 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:28:27,808 | INFO | PROGRES 28.3/30.0 menit | Diterima: 12209 | Tersimpan Unik: 12208 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:28:59,128 | INFO | PROGRES 28.8/30.0 menit | Diterima: 12426 | Tersimpan Unik: 12426 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:29:30,573 | INFO | PROGRES 29.4/30.0 menit | Diterima: 12793 | Tersimpan Unik: 12793 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:30:00,823 | INFO | PROGRES 29.9/30.0 menit | Diterima: 12920 | Tersimpan Unik: 12913 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:30:14,079 | INFO | ========================================================
+2026-12-12 18:30:14,080 | INFO | RINGKASAN SESI AKUISISI LANGSUNG
+2026-12-12 18:30:14,082 | INFO | Mulai (UTC)         : 2026-12-12T11:00:08.179443+00:00
+2026-12-12 18:30:14,082 | INFO | Selesai (UTC)       : 2026-12-12T11:30:14.074893+00:00
+2026-12-12 18:30:14,083 | INFO | Durasi Aktual       : 30.10 menit
+2026-12-12 18:30:14,083 | INFO | Total Event Diterima: 12962
+2026-12-12 18:30:14,083 | INFO | Total Unik Tersimpan: 12962
+2026-12-12 18:30:14,084 | INFO | Duplikat Diabaikan  : 0
+2026-12-12 18:30:14,084 | INFO | Payload Invalid     : 0
+2026-12-12 18:30:14,084 | INFO | Jumlah Reconnect    : 0
+2026-12-12 18:30:14,084 | INFO | Sampel Replay       : 500 event (replay_sample.jsonl)
+2026-12-12 18:30:14,084 | INFO | ========================================================
+2026-12-12 18:40:34,706 | INFO | ============================================================
+2026-12-12 18:40:34,706 | INFO | PENGUJIAN INTEGRITAS DATA (DUPLIKASI & PAYLOAD TIDAK VALID)
+2026-12-12 18:40:34,706 | INFO | ============================================================
+2026-12-12 18:40:34,710 | INFO | Jumlah baris awal pada tabel agg_trades: 12962
+2026-12-12 18:40:34,710 | INFO | 
+--- UJI 1: PENGIRIMAN ULANG PAYLOAD YANG SAMA (DUPLIKASI) ---
+2026-12-12 18:40:34,723 | INFO | Mengambil 1 payload aktual yang sudah tersimpan: symbol=BTCUSDT, agg_trade_id=4164735604, price=47697.66000000
+2026-12-12 18:40:34,727 | INFO | Hasil insert ulang -> Baru masuk: 0 | Duplikat diabaikan: 1
+2026-12-12 18:40:34,727 | INFO | Jumlah baris agg_trades setelah Uji 1: 12962 (Selisih: 0)
+2026-12-12 18:40:34,727 | INFO | STATUS UJI 1: LULUS (Kunci unik komposit & ON CONFLICT DO NOTHING mencegah duplikasi).
+2026-12-12 18:40:34,727 | INFO | 
+--- UJI 2A: PAYLOAD TIDAK VALID (LAPISAN VALIDASI KOLEKTOR) ---
+2026-12-12 18:40:34,727 | INFO | Menguji payload tidak valid #1: {"s": "BTCUSDT", "a": 999999999991, "T": 1734000000000, "p": "-500.00", "q": "0.01000000", "m": true}
+2026-12-12 18:40:34,748 | INFO | DITOLAK OLEH KOLEKTOR -> Alasan: Harga (-500.00) atau kuantitas (0.01000000) tidak positif
+2026-12-12 18:40:34,748 | INFO | Menguji payload tidak valid #2: {"s": "BTCUSDT", "a": 999999999992, "T": 1734000000000, "p": "90000.00"}
+2026-12-12 18:40:34,750 | INFO | DITOLAK OLEH KOLEKTOR -> Alasan: Field wajib 'q' tidak ditemukan atau null
+2026-12-12 18:40:34,751 | INFO | Jumlah baris agg_trades setelah Uji 2A: 12962 (Selisih: 0)
+2026-12-12 18:40:34,752 | INFO | 
+--- UJI 2B: PAYLOAD TIDAK VALID (LAPISAN CONSTRAINT POSTGRESQL) ---
+2026-12-12 18:40:34,752 | INFO | Mencoba INSERT langsung harga negatif (-500.00) ke PostgreSQL tanpa filter kolektor...
+2026-12-12 18:40:34,753 | INFO | DITOLAK OLEH POSTGRESQL -> new row for relation "agg_trades" violates check constraint "chk_price_positive"
+2026-12-12 18:40:34,755 | INFO | Jumlah baris agg_trades akhir: 12962 (Total selisih dari awal: 0)
+2026-12-12 18:40:34,755 | INFO | STATUS UJI 2: LULUS (Data tidak valid ditolak baik di kolektor maupun di constraint database).
+2026-12-12 18:40:34,755 | INFO | ============================================================
+2026-12-12 18:40:34,755 | INFO | Log hasil pengujian tersimpan di: integrity_test.log
+2026-12-12 18:40:59,747 | INFO | Koneksi PostgreSQL ke database 'tubes_kripto' BERHASIL.
+2026-12-12 18:41:00,490 | INFO | Terhubung ke wss://data-stream.binance.vision:443/ws/btcusdt@aggTrade | Target durasi: 3.0 menit
+2026-12-12 18:41:31,748 | INFO | PROGRES 0.5/3.0 menit | Diterima: 143 | Tersimpan Unik: 143 | Duplikat: 0 | Invalid: 0 | Reconnect: 0
+2026-12-12 18:42:03,538 | WARNING | KONEKSI TERPUTUS (). Mencoba menyambung ulang dalam 3 detik...
+2026-12-12 18:42:22,257 | INFO | RECONNECT BERHASIL | Durasi jeda: 18.715 detik
+2026-12-12 18:42:22,573 | INFO | PROGRES 1.4/3.0 menit | Diterima: 215 | Tersimpan Unik: 215 | Duplikat: 0 | Invalid: 0 | Reconnect: 1
+2026-12-12 18:42:53,366 | INFO | PROGRES 1.9/3.0 menit | Diterima: 315 | Tersimpan Unik: 315 | Duplikat: 0 | Invalid: 0 | Reconnect: 1
+2026-12-12 18:43:23,545 | INFO | PROGRES 2.4/3.0 menit | Diterima: 486 | Tersimpan Unik: 486 | Duplikat: 0 | Invalid: 0 | Reconnect: 1
+2026-12-12 18:43:53,531 | INFO | PROGRES 2.9/3.0 menit | Diterima: 698 | Tersimpan Unik: 696 | Duplikat: 0 | Invalid: 0 | Reconnect: 1
+2026-12-12 18:44:06,700 | INFO | ========================================================
+2026-12-12 18:44:06,701 | INFO | RINGKASAN SESI AKUISISI LANGSUNG
+2026-12-12 18:44:06,701 | INFO | Mulai (UTC)         : 2026-12-12T11:40:59.748013+00:00
+2026-12-12 18:44:06,701 | INFO | Selesai (UTC)       : 2026-12-12T11:44:06.698910+00:00
+2026-12-12 18:44:06,702 | INFO | Durasi Aktual       : 3.12 menit
+2026-12-12 18:44:06,702 | INFO | Total Event Diterima: 829
+2026-12-12 18:44:06,702 | INFO | Total Unik Tersimpan: 829
+2026-12-12 18:44:06,702 | INFO | Duplikat Diabaikan  : 0
+2026-12-12 18:44:06,702 | INFO | Payload Invalid     : 0
+2026-12-12 18:44:06,702 | INFO | Jumlah Reconnect    : 1
+2026-12-12 18:44:06,702 | INFO | Sampel Replay       : 0 event (replay_sample.jsonl)
+2026-12-12 18:44:06,704 | INFO | ========================================================

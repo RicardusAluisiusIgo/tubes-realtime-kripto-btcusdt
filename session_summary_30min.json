@@ -1,0 +1,12 @@
+{
+  "session_start_utc": "2026-12-12T11:00:08.179443+00:00",
+  "target_duration_minutes": 30.0,
+  "total_events_received": 12962,
+  "total_unique_inserted": 12962,
+  "total_duplicates_ignored": 0,
+  "total_invalid_rejected": 0,
+  "total_reconnects": 0,
+  "session_end_utc": "2026-12-12T11:30:14.074893+00:00",
+  "actual_duration_minutes": 30.1,
+  "replay_samples_saved": 500
+}
